@@ -1,0 +1,17 @@
+.container
+{
+    display: flex;
+    background-color: lightblue;
+    /* flex-direction: row; */
+    /* flex-direction: column; */
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.box
+{
+    width: 100px;
+    height: 100px;
+    margin: 20px;
+
+}

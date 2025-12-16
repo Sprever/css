@@ -1,0 +1,16 @@
+.box
+{
+    width: 300px;
+    height:  100px;
+    background-color: aqua;
+    text-align: center;
+    border-radius: 5px;
+    transition: backround-color 0.5s ease, transform .0.5s ease;
+}
+
+.box:hover
+{
+    background-color: bisque;
+    transform: scale(1.2);
+
+}
